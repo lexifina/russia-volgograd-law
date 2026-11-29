@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T06:27:06Z",
+ "generated": "2026-11-29T06:20:51Z",
  "latest": {
   "pravo-volgograd|russia/volgograd/acts": {
    "attempt": 1,
@@ -13,37 +13,25 @@
    },
    "census": {
     "checked": 1634,
-    "current": 1627,
+    "current": 1634,
     "gone": 0,
-    "held": 1627,
-    "newest_in_repo": "2026-11-24",
-    "pending": 7,
-    "repo": 1627,
+    "held": 1634,
+    "newest_in_repo": "2026-11-27",
+    "pending": 0,
+    "repo": 1634,
     "source_in_scope": 1634
    },
-   "check_id": "ru-pravo-volgograd-20261128T061534Z",
-   "commits": {
-    "count": 2,
-    "from": "6f30962e0ee24022ff2ff7faaaae5a92e5319d5c",
-    "to": "60cb3a3be3d29d4dfb0fda5cf3abb4316899258e"
-   },
+   "check_id": "ru-pravo-volgograd-20261129T060903Z",
+   "commits": null,
    "corpus": "russia/volgograd/acts",
    "error": null,
-   "finished": "2026-11-28T06:16:44Z",
+   "finished": "2026-11-29T06:09:50Z",
    "flags": [],
    "gap": 0,
-   "note": "publication.pravo.gov.ru, block region34: 1634 law-type documents listed (every page read); 1627 held here; 7 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
-   "outcome": "changed",
+   "note": "publication.pravo.gov.ru, block region34: 1634 law-type documents listed (every page read); 1634 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
+   "outcome": "no-change",
    "published": {
-    "added": [
-     "3400202611270002",
-     "3400202611270003",
-     "3400202611270004",
-     "3400202611270005",
-     "3400202611270006",
-     "3400202611270007",
-     "3400202611270008"
-    ],
+    "added": [],
     "changed": [],
     "removed": []
    },
@@ -51,34 +39,16 @@
    "runner": "lawwatch russia (65e3dde363)",
    "schema": "lexifina-check/1",
    "seen": {
-    "added": [
-     "3400202611270002",
-     "3400202611270003",
-     "3400202611270004",
-     "3400202611270005",
-     "3400202611270006",
-     "3400202611270007",
-     "3400202611270008"
-    ],
+    "added": [],
     "changed": [],
     "removed": []
    },
    "snapshot": "1634 law-type documents in block region34; newest published 2026-11-27",
    "source": "pravo-volgograd",
-   "started": "2026-11-28T06:15:34Z",
+   "started": "2026-11-29T06:09:03Z",
    "unexplained": 0,
    "update": {
-    "append": {
-     "commits": 1,
-     "corrections": null,
-     "extended_acts": [
-      "zakony-2026"
-     ],
-     "new_acts": []
-    },
-    "parts": [
-     "95-watch-20261128-001.json"
-    ]
+    "parts": []
    },
    "verify": {
     "cycle_days": 1,
