@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T06:19:19Z",
+ "generated": "2026-12-01T06:35:10Z",
  "latest": {
   "pravo-volgograd|russia/volgograd/acts": {
    "attempt": 1,
@@ -12,26 +12,32 @@
     "sampled": 2
    },
    "census": {
-    "checked": 1634,
+    "checked": 1635,
     "current": 1634,
     "gone": 0,
     "held": 1634,
     "newest_in_repo": "2026-11-27",
-    "pending": 0,
+    "pending": 1,
     "repo": 1634,
-    "source_in_scope": 1634
+    "source_in_scope": 1635
    },
-   "check_id": "ru-pravo-volgograd-20261130T060744Z",
-   "commits": null,
+   "check_id": "ru-pravo-volgograd-20261201T062210Z",
+   "commits": {
+    "count": 2,
+    "from": "6012f0aa2885405bcd433ceef751cecf3ce00fd5",
+    "to": "5612b11aab3b3b693172961b9e3bd3e59955a0e2"
+   },
    "corpus": "russia/volgograd/acts",
    "error": null,
-   "finished": "2026-11-30T06:08:24Z",
+   "finished": "2026-12-01T06:23:09Z",
    "flags": [],
    "gap": 0,
-   "note": "publication.pravo.gov.ru, block region34: 1634 law-type documents listed (every page read); 1634 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
-   "outcome": "no-change",
+   "note": "publication.pravo.gov.ru, block region34: 1635 law-type documents listed (every page read); 1634 held here; 1 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
+   "outcome": "changed",
    "published": {
-    "added": [],
+    "added": [
+     "3400202611300001"
+    ],
     "changed": [],
     "removed": []
    },
@@ -39,16 +45,28 @@
    "runner": "lawwatch russia (65e3dde363)",
    "schema": "lexifina-check/1",
    "seen": {
-    "added": [],
+    "added": [
+     "3400202611300001"
+    ],
     "changed": [],
     "removed": []
    },
-   "snapshot": "1634 law-type documents in block region34; newest published 2026-11-27",
+   "snapshot": "1635 law-type documents in block region34; newest published 2026-11-30",
    "source": "pravo-volgograd",
-   "started": "2026-11-30T06:07:44Z",
+   "started": "2026-12-01T06:22:10Z",
    "unexplained": 0,
    "update": {
-    "parts": []
+    "append": {
+     "commits": 1,
+     "corrections": null,
+     "extended_acts": [
+      "zakony-2026"
+     ],
+     "new_acts": []
+    },
+    "parts": [
+     "95-watch-20261201-001.json"
+    ]
    },
    "verify": {
     "cycle_days": 1,
@@ -57,7 +75,7 @@
     "method": "the portal's whole listing for the subject (read this check, every page) parsed by the builder (ru_catalogue.parse) and compared, publication day by publication day, with the corpus this repository is built from; each year's newest state rendered by the builder (gitlaw_common) against the files at the tip of main",
     "ok": true,
     "swept": 12,
-    "versions_checked": 444,
+    "versions_checked": 445,
     "versions_differ": 0
    }
   }
