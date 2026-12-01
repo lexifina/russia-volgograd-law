@@ -1,6 +1,6 @@
 # Volgograd Oblast: catalogue of the laws published in 2026 (facts only, no law text)
 
-Законы 2026 · 24 versions, from 2026-01-15 (latest in force: 2026-11-27) · <http://publication.pravo.gov.ru/documents/block/region34>
+Законы 2026 · 25 versions, from 2026-01-15 (latest in force: 2026-11-30) · <http://publication.pravo.gov.ru/documents/block/region34>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -102,3 +102,4 @@
 | Закон № 96-ОД | [96-od.md](96-od.md) | 1 | 2026-11-27 |
 | Закон № 97-ОД | [97-od.md](97-od.md) | 1 | 2026-11-27 |
 | Закон № 98-ОД | [98-od.md](98-od.md) | 1 | 2026-11-27 |
+| Закон № 99-ОД | [99-od.md](99-od.md) | 1 | 2026-11-30 |
