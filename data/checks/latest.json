@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T06:19:12Z",
+ "generated": "2026-12-05T06:37:21Z",
  "latest": {
   "pravo-volgograd|russia/volgograd/acts": {
    "attempt": 1,
@@ -13,31 +13,25 @@
    },
    "census": {
     "checked": 1636,
-    "current": 1635,
+    "current": 1636,
     "gone": 0,
-    "held": 1635,
-    "newest_in_repo": "2026-11-30",
-    "pending": 1,
-    "repo": 1635,
+    "held": 1636,
+    "newest_in_repo": "2026-12-03",
+    "pending": 0,
+    "repo": 1636,
     "source_in_scope": 1636
    },
-   "check_id": "ru-pravo-volgograd-20261204T060756Z",
-   "commits": {
-    "count": 2,
-    "from": "6aa38655ce76594e5615afd20e2e86221154be3f",
-    "to": "3c1550cc8b581748b98d397d44c6ba747efa84d4"
-   },
+   "check_id": "ru-pravo-volgograd-20261205T062641Z",
+   "commits": null,
    "corpus": "russia/volgograd/acts",
    "error": null,
-   "finished": "2026-12-04T06:08:51Z",
+   "finished": "2026-12-05T06:27:22Z",
    "flags": [],
    "gap": 0,
-   "note": "publication.pravo.gov.ru, block region34: 1636 law-type documents listed (every page read); 1635 held here; 1 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
-   "outcome": "changed",
+   "note": "publication.pravo.gov.ru, block region34: 1636 law-type documents listed (every page read); 1636 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
+   "outcome": "no-change",
    "published": {
-    "added": [
-     "3400202612030001"
-    ],
+    "added": [],
     "changed": [],
     "removed": []
    },
@@ -45,28 +39,16 @@
    "runner": "lawwatch russia (65e3dde363)",
    "schema": "lexifina-check/1",
    "seen": {
-    "added": [
-     "3400202612030001"
-    ],
+    "added": [],
     "changed": [],
     "removed": []
    },
    "snapshot": "1636 law-type documents in block region34; newest published 2026-12-03",
    "source": "pravo-volgograd",
-   "started": "2026-12-04T06:07:56Z",
+   "started": "2026-12-05T06:26:41Z",
    "unexplained": 0,
    "update": {
-    "append": {
-     "commits": 1,
-     "corrections": null,
-     "extended_acts": [
-      "zakony-2026"
-     ],
-     "new_acts": []
-    },
-    "parts": [
-     "95-watch-20261204-001.json"
-    ]
+    "parts": []
    },
    "verify": {
     "cycle_days": 1,

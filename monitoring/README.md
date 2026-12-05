@@ -4,18 +4,19 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Volgograd Oblast only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-04 06:08 UTC, Volgograd Oblast: Official Internet Portal of Legal Information (region34): 12 addresses read; 1 added, 0 changed, 0 removed; changes found; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-05 06:27 UTC, Volgograd Oblast: Official Internet Portal of Legal Information (region34): 12 addresses read; 0 added, 0 changed, 0 removed; no change; 0 not published, 0 of them with no reason.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [Volgograd Oblast: Official Internet Portal of Legal Information (region34)](http://publication.pravo.gov.ru/documents/block/region34) | `zakony-<year>/` | daily | 2026-12-04 06:08 UTC | changes found | watched |
+| [Volgograd Oblast: Official Internet Portal of Legal Information (region34)](http://publication.pravo.gov.ru/documents/block/region34) | `zakony-<year>/` | daily | 2026-12-05 06:27 UTC | no change | watched |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-05 06:26](checks/2026-12.md#ru-pravo-volgograd-20261205t062641z) | pravo-volgograd | 12 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-12-04 06:07](checks/2026-12.md#ru-pravo-volgograd-20261204t060756z) | pravo-volgograd | 12 | 1 | 0 | 0 | 0 (0) | changes found | [2](https://github.com/lexifina/russia-volgograd-law/compare/6aa38655ce76...3c1550cc8b58) |
 | [2026-12-03 06:06](checks/2026-12.md#ru-pravo-volgograd-20261203t060605z) | pravo-volgograd | 12 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-12-02 06:08](checks/2026-12.md#ru-pravo-volgograd-20261202t060819z) | pravo-volgograd | 12 | 0 | 0 | 0 | 0 (0) | no change | — |
