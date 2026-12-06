@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T06:37:21Z",
+ "generated": "2026-12-06T06:24:58Z",
  "latest": {
   "pravo-volgograd|russia/volgograd/acts": {
    "attempt": 1,
@@ -21,11 +21,11 @@
     "repo": 1636,
     "source_in_scope": 1636
    },
-   "check_id": "ru-pravo-volgograd-20261205T062641Z",
+   "check_id": "ru-pravo-volgograd-20261206T061430Z",
    "commits": null,
    "corpus": "russia/volgograd/acts",
    "error": null,
-   "finished": "2026-12-05T06:27:22Z",
+   "finished": "2026-12-06T06:15:11Z",
    "flags": [],
    "gap": 0,
    "note": "publication.pravo.gov.ru, block region34: 1636 law-type documents listed (every page read); 1636 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
@@ -45,7 +45,7 @@
    },
    "snapshot": "1636 law-type documents in block region34; newest published 2026-12-03",
    "source": "pravo-volgograd",
-   "started": "2026-12-05T06:26:41Z",
+   "started": "2026-12-06T06:14:30Z",
    "unexplained": 0,
    "update": {
     "parts": []
