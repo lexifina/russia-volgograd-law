@@ -6,8 +6,8 @@ How global-law measures how current every country is: [global-law FRESHNESS.md](
 
 ### Volgograd Oblast: Official Internet Portal of Legal Information (region34) · `russia/volgograd/acts`
 
-- The official source last read and every act held here checked against it: **2026-12-08 06:11 UTC**.
-- Acts held here: 1 636; current at the source: 1 636; changed at the source since the version held here: 1; no longer at the source: 0.
+- The official source last read and every act held here checked against it: **2026-12-09 16:03 UTC**.
+- Acts held here: 1 637; current at the source: 1 637; changed at the source since the version held here: 3; no longer at the source: 0.
 - Not published: 0 (—); with no reason: 0.
 
 In detail: [monitoring/](monitoring/README.md). For programs: [data/checks/latest.json](data/checks/latest.json).
