@@ -4,18 +4,26 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Volgograd Oblast only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-10 00:58 UTC, Volgograd Oblast: Official Internet Portal of Legal Information (region34): 12 addresses read; 0 added, 0 changed, 0 removed; no change; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-11 15:06 UTC, Volgograd Oblast: Official Internet Portal of Legal Information (region34): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [Volgograd Oblast: Official Internet Portal of Legal Information (region34)](http://publication.pravo.gov.ru/documents/block/region34) | `zakony-<year>/` | daily | 2026-12-10 00:58 UTC | no change | watched |
+| [Volgograd Oblast: Official Internet Portal of Legal Information (region34)](http://publication.pravo.gov.ru/documents/block/region34) | `zakony-<year>/` | daily | 2026-12-10 00:58 UTC | the check failed | watched |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-11 15:06](checks/2026-12.md#ru-pravo-volgograd-20261211t150607z) | pravo-volgograd | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 14:06](checks/2026-12.md#ru-pravo-volgograd-20261211t140612z) | pravo-volgograd | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 13:06](checks/2026-12.md#ru-pravo-volgograd-20261211t130635z) | pravo-volgograd | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 12:06](checks/2026-12.md#ru-pravo-volgograd-20261211t120619z) | pravo-volgograd | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 11:21](checks/2026-12.md#ru-pravo-volgograd-20261211t112100z) | pravo-volgograd | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 10:05](checks/2026-12.md#ru-pravo-volgograd-20261211t100559z) | pravo-volgograd | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 09:06](checks/2026-12.md#ru-pravo-volgograd-20261211t090603z) | pravo-volgograd | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 05:14](checks/2026-12.md#ru-pravo-volgograd-20261211t051405z) | pravo-volgograd | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-10 00:57](checks/2026-12.md#ru-pravo-volgograd-20261210t005737z) | pravo-volgograd | 12 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-12-09 16:02](checks/2026-12.md#ru-pravo-volgograd-20261209t160242z) | pravo-volgograd | 12 | 3 | 0 | 0 | 0 (0) | changes found | [2](https://github.com/lexifina/russia-volgograd-law/compare/6dd236ea7dee...60f8740566b1) |
 | [2026-12-08 06:10](checks/2026-12.md#ru-pravo-volgograd-20261208t061041z) | pravo-volgograd | 12 | 1 | 0 | 0 | 0 (0) | changes found | [2](https://github.com/lexifina/russia-volgograd-law/compare/f22b44431864...dee54341caa7) |
