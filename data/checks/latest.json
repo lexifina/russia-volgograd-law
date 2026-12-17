@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-16T15:12:44Z",
+ "generated": "2026-12-17T15:14:45Z",
  "latest": {
   "pravo-volgograd|russia/volgograd/acts": {
-   "attempt": 9,
+   "attempt": 8,
    "audit": null,
    "census": {},
-   "check_id": "ru-pravo-volgograd-20261216T150559Z",
+   "check_id": "ru-pravo-volgograd-20261217T150634Z",
    "commits": null,
    "corpus": "russia/volgograd/acts",
    "error": "RuntimeError: russia-volgograd-law: the builder's corpus.d could not be copied from the build machine",
-   "finished": "2026-12-16T15:06:00Z",
+   "finished": "2026-12-17T15:06:36Z",
    "flags": [],
    "gap": 0,
    "note": null,
@@ -29,7 +29,7 @@
    },
    "snapshot": null,
    "source": "pravo-volgograd",
-   "started": "2026-12-16T15:05:59Z",
+   "started": "2026-12-17T15:06:34Z",
    "unexplained": 0,
    "verify": null
   }
